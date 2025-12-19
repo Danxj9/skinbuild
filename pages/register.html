@@ -1,0 +1,111 @@
+<!--<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Register — Skinbuild</title>
+<link rel="stylesheet" href="../css/main.css" />
+</head>
+<body class="bg-background text-text-primary flex items-center justify-center min-h-screen">
+  <main class="w-full max-w-md p-6 bg-white rounded-lg shadow">
+    <h1 class="text-xl font-bold mb-4">Create an account</h1>
+    <form id="registerForm" class="space-y-3">
+      <input id="name" placeholder="Full name" required class="w-full p-2 border rounded" />
+      <input id="email" type="email" placeholder="Email" required class="w-full p-2 border rounded" />
+      <input id="password" type="password" placeholder="Password" required class="w-full p-2 border rounded" />
+      <button class="w-full py-2 bg-primary text-white rounded">Register</button>
+    </form>
+    <p class="mt-3 text-sm">Already registered? <a href="login.html" class="underline">Log in</a></p>
+  </main>
+
+<script type="module">
+document.getElementById("registerForm").addEventListener("submit", async (e) => {
+  e.preventDefault();
+  const name = document.getElementById("name").value.trim();
+  const email = document.getElementById("email").value.trim();
+  const password = document.getElementById("password").value.trim();
+
+  try {
+    const res = await fetch("http://localhost:5000/api/users/register", {
+      method: "POST",
+      headers: {"Content-Type": "application/json"},
+      body: JSON.stringify({ name, email, password })
+    });
+
+    const data = await res.json();
+    if (!res.ok) throw new Error(data.message || "Registration failed");
+
+    alert("Check your email for a verification code.");
+    // go to verify page, prefilling email
+    window.location.href = `verify.html?email=${encodeURIComponent(email)}`;
+  } catch (err) {
+    alert(err.message || "Registration failed");
+  }
+});
+</script>
+<script type="module">
+  import { registerUser } from "../js/api.js";
+
+  async function submitForm(e) {
+      e.preventDefault();
+
+      const data = {
+          name: document.getElementById("name").value,
+          email: document.getElementById("email").value,
+          password: document.getElementById("password").value,
+      };
+
+      const result = await registerUser(data);
+      console.log(result);
+  }
+</script>
+</body>
+</html>-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Register — Skinbuild</title>
+  <link rel="stylesheet" href="../css/main.css" />
+</head>
+<body class="bg-background text-text-primary flex items-center justify-center min-h-screen">
+  <main class="w-full max-w-md p-6 bg-white rounded-lg shadow">
+    <h1 class="text-xl font-bold mb-4">Create an account</h1>
+    <form id="registerForm" class="space-y-3">
+      <input id="name" placeholder="Full name" required class="w-full p-2 border rounded" />
+      <input id="email" type="email" placeholder="Email" required class="w-full p-2 border rounded" />
+      <input id="password" type="password" placeholder="Password" required class="w-full p-2 border rounded" />
+      <button type="submit" class="w-full py-2 bg-primary text-white rounded">Register</button>
+    </form>
+    <p class="mt-3 text-sm">
+      Already registered? <a href="login.html" class="underline">Log in</a>
+    </p>
+  </main>
+
+  <script type="module">
+    import { registerUser } from "../js/api.js";
+
+    const registerForm = document.getElementById("registerForm");
+
+    registerForm.addEventListener("submit", async (e) => {
+      e.preventDefault();
+
+      const data = {
+        name: registerForm.name.value.trim(),
+        email: registerForm.email.value.trim(),
+        password: registerForm.password.value.trim(),
+      };
+
+      try {
+        const res = await registerUser(data);
+        alert(res.message || "Check your email for a verification code.");
+        window.location.href = `verify.html?email=${encodeURIComponent(data.email)}`;
+      } catch (err) {
+        alert(err.message || "Registration failed");
+      }
+    });
+  </script>
+</body>
+</html>
+

@@ -1,0 +1,750 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Product Categories - Skinbuild store | Curated Collections for Every Skin Type & Tone</title>
+    
+    <link rel="stylesheet" href="../css/main.css" />
+    <meta name="description" content="Discover curated skincare collections organized by skin tone, type, and concerns. Advanced filtering and personalized recommendations for your unique skin profile." />
+</head>
+<body class="bg-background text-text-primary">
+    <!-- Navigation Header -->
+    <header class="sticky top-0 z-50 bg-background/95 backdrop-blur-sm border-b border-secondary-200">
+        <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16">
+                <!-- Logo -->
+                <div class="flex-shrink-0">
+                    <a href="homepage.html" class="flex items-center space-x-2">
+                        <svg class="w-8 h-8 text-primary" viewBox="0 0 32 32" fill="currentColor">
+                            <path d="M16 2C8.268 2 2 8.268 2 16s6.268 14 14 14 14-6.268 14-14S23.732 2 16 2zm0 4c5.514 0 10 4.486 10 10s-4.486 10-10 10S6 21.514 6 16 10.486 6 16 6zm-2 4v12l8-6-8-6z"/>
+                        </svg>
+                        <span class="text-xl font-semibold font-accent text-primary">Skinbuild</span>
+                    </a>
+                </div>
+
+                <!-- Desktop Navigation -->
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-8">
+                        <a href="homepage.html" class="text-text-secondary hover:text-primary transition-smooth px-3 py-2 rounded-md text-sm">Home</a>
+                        <a href="product_categories.html" class="text-primary font-medium px-3 py-2 rounded-md text-sm">Products</a>
+                        <a href="skin_assessment_tool.html" class="text-text-secondary hover:text-primary transition-smooth px-3 py-2 rounded-md text-sm">Skin Assessment</a>
+                        <a href="wholesale_portal.html" class="text-text-secondary hover:text-primary transition-smooth px-3 py-2 rounded-md text-sm">Wholesale</a>
+                    </div>
+                </div>
+
+                <!-- CTA Buttons -->
+                <div class="flex items-center space-x-4">
+                    <a href="skin_assessment_tool.html" class="hidden sm:inline-flex items-center px-4 py-2 border border-primary text-primary hover:bg-primary hover:text-white transition-smooth rounded-md text-sm font-medium">
+                        Take Assessment
+                    </a>
+                    <a href="customer_account.html" class="inline-flex items-center px-4 py-2 bg-primary text-white hover:bg-primary-600 transition-smooth rounded-md text-sm font-medium">
+                        Account
+                    </a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Page Header -->
+    <section class="bg-surface py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center">
+                <h1 class="text-4xl md:text-5xl font-accent font-medium text-primary mb-4">
+                    Curated Collections
+                </h1>
+                <p class="text-xl text-text-secondary max-w-3xl mx-auto mb-8">
+                    Discover skincare solutions organized by skin tone, type, and concerns. Every product is carefully selected to celebrate your unique skin journey.
+                </p>
+                
+                <!-- Quick Assessment CTA -->
+                <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
+                    <a href="skin_assessment_tool.html" class="inline-flex items-center px-6 py-3 bg-accent text-white hover:bg-accent-600 transition-smooth rounded-lg font-medium">
+                        <svg class="w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                        </svg>
+                        Find My Products
+                    </a>
+                    <div class="text-text-secondary text-sm">
+                        Not sure where to start? Take our 2-minute assessment
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Advanced Search & Filters -->
+    <section class="py-8 bg-background border-b border-secondary-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Search Bar -->
+            <div class="mb-6">
+                <div class="relative max-w-2xl mx-auto">
+                    <input type="text" placeholder="Search products, ingredients, or skin concerns..." class="w-full px-4 py-3 pl-12 pr-16 border border-secondary-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-primary transition-smooth" />
+                    <svg class="absolute left-4 top-1/2 transform -translate-y-1/2 w-5 h-5 text-text-secondary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/>
+                    </svg>
+                    <button class="absolute right-3 top-1/2 transform -translate-y-1/2 px-3 py-1 bg-primary text-white rounded-md text-sm hover:bg-primary-600 transition-smooth">
+                        Search
+                    </button>
+                </div>
+            </div>
+
+            <!-- Filter Tabs -->
+            <div class="flex flex-wrap justify-center gap-2 mb-6">
+                <button class="px-4 py-2 bg-primary text-white rounded-lg font-medium transition-smooth">All Products</button>
+                <button class="px-4 py-2 bg-surface text-text-secondary hover:bg-primary hover:text-white rounded-lg font-medium transition-smooth">By Skin Tone</button>
+                <button class="px-4 py-2 bg-surface text-text-secondary hover:bg-primary hover:text-white rounded-lg font-medium transition-smooth">By Skin Type</button>
+                <button class="px-4 py-2 bg-surface text-text-secondary hover:bg-primary hover:text-white rounded-lg font-medium transition-smooth">By Concern</button>
+                <button class="px-4 py-2 bg-surface text-text-secondary hover:bg-primary hover:text-white rounded-lg font-medium transition-smooth">New Arrivals</button>
+                <button class="px-4 py-2 bg-surface text-text-secondary hover:bg-primary hover:text-white rounded-lg font-medium transition-smooth">Best Sellers</button>
+            </div>
+
+            <!-- Advanced Filters -->
+            <div class="grid md:grid-cols-4 gap-4">
+                <!-- Skin Tone Filter -->
+                <div class="relative">
+                    <select class="w-full px-4 py-2 border border-secondary-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-primary transition-smooth appearance-none bg-white">
+                        <option>All Skin Tones</option>
+                        <option>Fair (Light)</option>
+                        <option>Medium/Olive</option>
+                        <option>Dark (Deep)</option>
+                    </select>
+                    <svg class="absolute right-3 top-1/2 transform -translate-y-1/2 w-4 h-4 text-text-secondary pointer-events-none" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+                    </svg>
+                </div>
+
+                <!-- Skin Type Filter -->
+                <div class="relative">
+                    <select class="w-full px-4 py-2 border border-secondary-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-primary transition-smooth appearance-none bg-white">
+                        <option>All Skin Types</option>
+                        <option>Oily</option>
+                        <option>Dry</option>
+                        <option>Combination</option>
+                        <option>Sensitive</option>
+                        <option>Normal</option>
+                    </select>
+                    <svg class="absolute right-3 top-1/2 transform -translate-y-1/2 w-4 h-4 text-text-secondary pointer-events-none" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+                    </svg>
+                </div>
+
+                <!-- Price Range Filter -->
+                <div class="relative">
+                    <select class="w-full px-4 py-2 border border-secondary-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-primary transition-smooth appearance-none bg-white">
+                        <option>All Prices</option>
+                        <option>Under $25</option>
+                        <option>$25 - $50</option>
+                        <option>$50 - $100</option>
+                        <option>Over $100</option>
+                    </select>
+                    <svg class="absolute right-3 top-1/2 transform -translate-y-1/2 w-4 h-4 text-text-secondary pointer-events-none" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+                    </svg>
+                </div>
+
+                <!-- Reset Filters -->
+                <button class="flex items-center justify-center px-4 py-2 border border-secondary-300 text-text-secondary hover:bg-surface rounded-lg transition-smooth">
+                    <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"/>
+                    </svg>
+                    Reset
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Visual Skin Tone Matching -->
+    <section class="py-12 bg-surface">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-8">
+                <h2 class="text-3xl font-accent font-medium text-primary mb-4">
+                    Shop by Skin Tone
+                </h2>
+                <p class="text-lg text-text-secondary">
+                    Find products specifically formulated for your beautiful skin tone
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Fair Skin Tone -->
+                <div class="bg-background rounded-2xl shadow-soft overflow-hidden group hover:shadow-lg transition-smooth">
+                    <div class="relative h-64 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1594824492386-2a5c2100e5c1?q=80&w=1287&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Fair skin tone model" class="w-full h-full object-cover group-hover:scale-105 transition-smooth" loading="lazy" onerror="this.src='https://images.pexels.com/photos/3762879/pexels-photo-3762879.jpeg'; this.onerror=null;" />
+                        <div class="absolute inset-0 bg-gradient-to-t from-primary-900/70 via-transparent to-transparent"></div>
+                        <div class="absolute bottom-4 left-4 right-4 text-white">
+                            <h3 class="text-xl font-semibold mb-2">Fair Skin Collection</h3>
+                            <p class="text-sm opacity-90">Light tones with pink, neutral, or yellow undertones</p>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="text-text-secondary text-sm">24 Products</span>
+                            <div class="flex space-x-1">
+                                <div class="w-4 h-4 rounded-full bg-secondary-100 border border-secondary-300"></div>
+                                <div class="w-4 h-4 rounded-full bg-secondary-200 border border-secondary-300"></div>
+                                <div class="w-4 h-4 rounded-full bg-secondary-300 border border-secondary-300"></div>
+                            </div>
+                        </div>
+                        <a href="product_categories.html" class="w-full inline-flex items-center justify-center px-4 py-2 bg-primary text-white hover:bg-primary-600 transition-smooth rounded-lg font-medium">
+                            Shop Fair Skin
+                            <svg class="w-4 h-4 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Medium/Olive Skin Tone -->
+                <div class="bg-background rounded-2xl shadow-soft overflow-hidden group hover:shadow-lg transition-smooth">
+                    <div class="relative h-64 overflow-hidden">
+                        <img src="https://images.pexels.com/photos/1239291/pexels-photo-1239291.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt="Medium olive skin tone model" class="w-full h-full object-cover group-hover:scale-105 transition-smooth" loading="lazy" onerror="this.src='https://images.pixabay.com/photo/2016/11/21/12/42/beard-1845166_1280.jpg'; this.onerror=null;" />
+                        <div class="absolute inset-0 bg-gradient-to-t from-primary-900/70 via-transparent to-transparent"></div>
+                        <div class="absolute bottom-4 left-4 right-4 text-white">
+                            <h3 class="text-xl font-semibold mb-2">Medium/Olive Collection</h3>
+                            <p class="text-sm opacity-90">Medium tones with warm, olive, or golden undertones</p>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="text-text-secondary text-sm">32 Products</span>
+                            <div class="flex space-x-1">
+                                <div class="w-4 h-4 rounded-full bg-accent-200 border border-secondary-300"></div>
+                                <div class="w-4 h-4 rounded-full bg-accent-300 border border-secondary-300"></div>
+                                <div class="w-4 h-4 rounded-full bg-accent-400 border border-secondary-300"></div>
+                            </div>
+                        </div>
+                        <a href="product_categories.html" class="w-full inline-flex items-center justify-center px-4 py-2 bg-primary text-white hover:bg-primary-600 transition-smooth rounded-lg font-medium">
+                            Shop Medium/Olive
+                            <svg class="w-4 h-4 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Dark Skin Tone -->
+                <div class="bg-background rounded-2xl shadow-soft overflow-hidden group hover:shadow-lg transition-smooth">
+                    <div class="relative h-64 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=1261&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Dark skin tone model" class="w-full h-full object-cover group-hover:scale-105 transition-smooth" loading="lazy" onerror="this.src='https://images.pexels.com/photos/415829/pexels-photo-415829.jpeg'; this.onerror=null;" />
+                        <div class="absolute inset-0 bg-gradient-to-t from-primary-900/70 via-transparent to-transparent"></div>
+                        <div class="absolute bottom-4 left-4 right-4 text-white">
+                            <h3 class="text-xl font-semibold mb-2">Dark Skin Collection</h3>
+                            <p class="text-sm opacity-90">Deep tones with rich, warm, or cool undertones</p>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="text-text-secondary text-sm">28 Products</span>
+                            <div class="flex space-x-1">
+                                <div class="w-4 h-4 rounded-full bg-primary-600 border border-secondary-300"></div>
+                                <div class="w-4 h-4 rounded-full bg-primary-700 border border-secondary-300"></div>
+                                <div class="w-4 h-4 rounded-full bg-primary-800 border border-secondary-300"></div>
+                            </div>
+                        </div>
+                        <a href="product_categories.html" class="w-full inline-flex items-center justify-center px-4 py-2 bg-primary text-white hover:bg-primary-600 transition-smooth rounded-lg font-medium">
+                            Shop Dark Skin
+                            <svg class="w-4 h-4 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skin Type Solutions -->
+    <section class="py-12 bg-background">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-accent font-medium text-primary mb-4">
+                    Solutions by Skin Type
+                </h2>
+                <p class="text-lg text-text-secondary">
+                    Targeted formulations for your specific skin type needs
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Oily Skin -->
+                <div class="bg-surface p-6 rounded-xl shadow-soft hover:shadow-lg transition-smooth">
+                    <div class="w-12 h-12 bg-success-100 rounded-lg flex items-center justify-center mb-4">
+                        <svg class="w-6 h-6 text-success" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-semibold text-primary mb-2">Oily Skin</h3>
+                    <p class="text-text-secondary mb-4">Oil control, pore refinement, and shine reduction</p>
+                    <div class="flex items-center justify-between mb-4">
+                        <span class="text-sm text-text-secondary">18 Products</span>
+                        <span class="text-sm text-success font-medium">Bestseller</span>
+                    </div>
+                    <a href="product_categories.html" class="w-full inline-flex items-center justify-center px-4 py-2 border border-primary text-primary hover:bg-primary hover:text-white transition-smooth rounded-lg font-medium">
+                        Shop Oily Skin
+                    </a>
+                </div>
+
+                <!-- Dry Skin -->
+                <div class="bg-surface p-6 rounded-xl shadow-soft hover:shadow-lg transition-smooth">
+                    <div class="w-12 h-12 bg-accent-100 rounded-lg flex items-center justify-center mb-4">
+                        <svg class="w-6 h-6 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-semibold text-primary mb-2">Dry Skin</h3>
+                    <p class="text-text-secondary mb-4">Deep hydration, barrier repair, and moisture retention</p>
+                    <div class="flex items-center justify-between mb-4">
+                        <span class="text-sm text-text-secondary">22 Products</span>
+                        <span class="text-sm text-warning font-medium">Popular</span>
+                    </div>
+                    <a href="product_categories.html" class="w-full inline-flex items-center justify-center px-4 py-2 border border-primary text-primary hover:bg-primary hover:text-white transition-smooth rounded-lg font-medium">
+                        Shop Dry Skin
+                    </a>
+                </div>
+
+                <!-- Sensitive Skin -->
+                <div class="bg-surface p-6 rounded-xl shadow-soft hover:shadow-lg transition-smooth">
+                    <div class="w-12 h-12 bg-primary-100 rounded-lg flex items-center justify-center mb-4">
+                        <svg class="w-6 h-6 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-semibold text-primary mb-2">Sensitive Skin</h3>
+                    <p class="text-text-secondary mb-4">Gentle formulas, soothing ingredients, hypoallergenic</p>
+                    <div class="flex items-center justify-between mb-4">
+                        <span class="text-sm text-text-secondary">16 Products</span>
+                        <span class="text-sm text-primary font-medium">Gentle</span>
+                    </div>
+                    <a href="product_categories.html" class="w-full inline-flex items-center justify-center px-4 py-2 border border-primary text-primary hover:bg-primary hover:text-white transition-smooth rounded-lg font-medium">
+                        Shop Sensitive
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Products Grid -->
+    <section class="py-12 bg-surface">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between mb-8">
+                <div>
+                    <h2 class="text-3xl font-accent font-medium text-primary mb-2">
+                        Featured Products
+                    </h2>
+                    <p class="text-text-secondary">Showing 12 of 84 products</p>
+                </div>
+                <div class="flex items-center space-x-4">
+                    <span class="text-sm text-text-secondary">Sort by:</span>
+                    <select class="px-3 py-2 border border-secondary-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-primary transition-smooth appearance-none bg-white">
+                        <option>Best Sellers</option>
+                        <option>Price: Low to High</option>
+                        <option>Price: High to Low</option>
+                        <option>Newest First</option>
+                        <option>Customer Rating</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Product 1 -->
+                <div class="bg-background rounded-xl shadow-soft overflow-hidden group hover:shadow-lg transition-smooth">
+                    <div class="relative aspect-square overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1556228720-195a672e8a03?q=80&w=1287&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Radiance Boost Serum" class="w-full h-full object-cover group-hover:scale-105 transition-smooth" loading="lazy" onerror="this.src='https://images.pexels.com/photos/4465124/pexels-photo-4465124.jpeg'; this.onerror=null;" />
+                        <div class="absolute top-3 left-3">
+                            <span class="bg-success text-white text-xs px-2 py-1 rounded-full">Bestseller</span>
+                        </div>
+                        <div class="absolute top-3 right-3">
+                            <button class="w-8 h-8 bg-white/90 rounded-full flex items-center justify-center hover:bg-white transition-smooth">
+                                <svg class="w-4 h-4 text-text-secondary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/>
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="p-4">
+                        <h3 class="text-lg font-semibold text-primary mb-1">Radiance Boost Serum</h3>
+                        <p class="text-text-secondary text-sm mb-2">Vitamin C + Niacinamide</p>
+                        <div class="flex items-center mb-2">
+                            <div class="flex text-warning mr-2">
+                                <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+                                <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+                                <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+                                <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+                                <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+                            </div>
+                            <span class="text-text-secondary text-sm">(124)</span>
+                        </div>
+                        <div class="flex items-center justify-between mb-3">
+                            <span class="text-xl font-semibold text-primary">$48</span>
+                            <div class="flex space-x-1">
+                                <div class="w-3 h-3 rounded-full bg-secondary-200 border border-secondary-300" title="Fair"></div>
+                                <div class="w-3 h-3 rounded-full bg-accent-300 border border-secondary-300" title="Medium"></div>
+                                <div class="w-3 h-3 rounded-full bg-primary-700 border border-secondary-300" title="Dark"></div>
+                            </div>
+                        </div>
+                        <a href="product_detail.html" class="w-full inline-flex items-center justify-center px-4 py-2 bg-primary text-white hover:bg-primary-600 transition-smooth rounded-lg text-sm font-medium">
+                            View Details
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="bg-background rounded-xl shadow-soft overflow-hidden group hover:shadow-lg transition-smooth">
+                    <div class="relative aspect-square overflow-hidden">
+                        <img src="https://images.pexels.com/photos/4465831/pexels-photo-4465831.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt="Deep Hydration Cream" class="w-full h-full object-cover group-hover:scale-105 transition-smooth" loading="lazy" onerror="this.src='https://images.pixabay.com/photo/2020/05/18/16/17/social-media-5187243_1280.jpg'; this.onerror=null;" />
+                        <div class="absolute top-3 left-3">
+                            <span class="bg-accent text-white text-xs px-2 py-1 rounded-full">New</span>
+                        </div>
+                        <div class="absolute top-3 right-3">
+                            <button class="w-8 h-8 bg-white/90 rounded-full flex items-center justify-center hover:bg-white transition-smooth">
+                                <svg class="w-4 h-4 text-text-secondary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/>
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="p-4">
+                        <h3 class="text-lg font-semibold text-primary mb-1">Deep Hydration Cream</h3>
+                        <p class="text-text-secondary text-sm mb-2">Hyaluronic Acid + Ceramides</p>
+                        <div class="flex items-center mb-2">
+                            <div class="flex text-warning mr-2">
+                                <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+                                <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+                                <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+                                <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+                                <svg class="w-4 h-4 text-secondary-400" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+                            </div>
+                            <span class="text-text-secondary text-sm">(89)</span>
+                        </div>
+                        <div class="flex items-center justify-between mb-3">
+                            <span class="text-xl font-semibold text-primary">$36</span>
+                            <div class="flex space-x-1">
+                                <div class="w-3 h-3 rounded-full bg-secondary-200 border border-secondary-300" title="Fair"></div>
+                                <div class="w-3 h-3 rounded-full bg-accent-300 border border-secondary-300" title="Medium"></div>
+                                <div class="w-3 h-3 rounded-full bg-primary-700 border border-secondary-300" title="Dark"></div>
+                            </div>
+                        </div>
+                        <a href="product_detail.html" class="w-full inline-flex items-center justify-center px-4 py-2 bg-primary text-white hover:bg-primary-600 transition-smooth rounded-lg text-sm font-medium">
+                            View Details
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="bg-background rounded-xl shadow-soft overflow-hidden group hover:shadow-lg transition-smooth">
+                    <div class="relative aspect-square overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?q=80&w=1740&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Gentle Daily Cleanser" class="w-full h-full object-cover group-hover:scale-105 transition-smooth" loading="lazy" onerror="this.src='https://images.pexels.com/photos/4465124/pexels-photo-4465124.jpeg'; this.onerror=null;" />
+                        <div class="absolute top-3 right-3">
+                            <button class="w-8 h-8 bg-white/90 rounded-full flex items-center justify-center hover:bg-white transition-smooth">
+                                <svg class="w-4 h-4 text-text-secondary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/>
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="p-4">
+                        <h3 class="text-lg font-semibold text-primary mb-1">Gentle Daily Cleanser</h3>
+                        <p class="text-text-secondary text-sm mb-2">Sensitive Skin Formula</p>
+                        <div class="flex items-center mb-2">
+                            <div class="flex text-warning mr-2">
+                                <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+                                <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+                                <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+                                <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+                                <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+                            </div>
+                            <span class="text-text-secondary text-sm">(156)</span>
+                        </div>
+                        <div class="flex items-center justify-between mb-3">
+                            <span class="text-xl font-semibold text-primary">$24</span>
+                            <div class="flex space-x-1">
+                                <div class="w-3 h-3 rounded-full bg-secondary-200 border border-secondary-300" title="Fair"></div>
+                                <div class="w-3 h-3 rounded-full bg-accent-300 border border-secondary-300" title="Medium"></div>
+                                <div class="w-3 h-3 rounded-full bg-primary-700 border border-secondary-300" title="Dark"></div>
+                            </div>
+                        </div>
+                        <a href="product_detail.html" class="w-full inline-flex items-center justify-center px-4 py-2 bg-primary text-white hover:bg-primary-600 transition-smooth rounded-lg text-sm font-medium">
+                            View Details
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Product 4 -->
+                <div class="bg-background rounded-xl shadow-soft overflow-hidden group hover:shadow-lg transition-smooth">
+                    <div class="relative aspect-square overflow-hidden">
+                        <img src="https://images.pexels.com/photos/7755264/pexels-photo-7755264.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt="Daily SPF 30 Moisturizer" class="w-full h-full object-cover group-hover:scale-105 transition-smooth" loading="lazy" onerror="this.src='https://images.pixabay.com/photo/2020/05/18/16/17/social-media-5187243_1280.jpg'; this.onerror=null;" />
+                        <div class="absolute top-3 left-3">
+                            <span class="bg-warning text-white text-xs px-2 py-1 rounded-full">Popular</span>
+                        </div>
+                        <div class="absolute top-3 right-3">
+                            <button class="w-8 h-8 bg-white/90 rounded-full flex items-center justify-center hover:bg-white transition-smooth">
+                                <svg class="w-4 h-4 text-text-secondary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/>
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="p-4">
+                        <h3 class="text-lg font-semibold text-primary mb-1">Daily SPF 30 Moisturizer</h3>
+                        <p class="text-text-secondary text-sm mb-2">Broad Spectrum Protection</p>
+                        <div class="flex items-center mb-2">
+                            <div class="flex text-warning mr-2">
+                                <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+                                <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+                                <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+                                <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+                                <svg class="w-4 h-4 text-secondary-400" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+                            </div>
+                            <span class="text-text-secondary text-sm">(203)</span>
+                        </div>
+                        <div class="flex items-center justify-between mb-3">
+                            <span class="text-xl font-semibold text-primary">$42</span>
+                            <div class="flex space-x-1">
+                                <div class="w-3 h-3 rounded-full bg-secondary-200 border border-secondary-300" title="Fair"></div>
+                                <div class="w-3 h-3 rounded-full bg-accent-300 border border-secondary-300" title="Medium"></div>
+                                <div class="w-3 h-3 rounded-full bg-primary-700 border border-secondary-300" title="Dark"></div>
+                            </div>
+                        </div>
+                        <a href="product_detail.html" class="w-full inline-flex items-center justify-center px-4 py-2 bg-primary text-white hover:bg-primary-600 transition-smooth rounded-lg text-sm font-medium">
+                            View Details
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Additional Products (5-8) -->
+                <!-- Product 5 -->
+                <div class="bg-background rounded-xl shadow-soft overflow-hidden group hover:shadow-lg transition-smooth">
+                    <div class="relative aspect-square overflow-hidden">
+                        <img src="https://images.pixabay.com/photo/2020/05/18/16/17/social-media-5187243_1280.jpg" alt="Exfoliating Toner" class="w-full h-full object-cover group-hover:scale-105 transition-smooth" loading="lazy" onerror="this.src='https://images.pexels.com/photos/4465124/pexels-photo-4465124.jpeg'; this.onerror=null;" />
+                        <div class="absolute top-3 right-3">
+                            <button class="w-8 h-8 bg-white/90 rounded-full flex items-center justify-center hover:bg-white transition-smooth">
+                                <svg class="w-4 h-4 text-text-secondary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/>
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="p-4">
+                        <h3 class="text-lg font-semibold text-primary mb-1">Exfoliating Toner</h3>
+                        <p class="text-text-secondary text-sm mb-2">BHA + AHA Complex</p>
+                        <div class="flex items-center mb-2">
+                            <div class="flex text-warning mr-2">
+                                <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+                                <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+                                <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+                                <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+                                <svg class="w-4 h-4 text-secondary-400" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+                            </div>
+                            <span class="text-text-secondary text-sm">(67)</span>
+                        </div>
+                        <div class="flex items-center justify-between mb-3">
+                            <span class="text-xl font-semibold text-primary">$32</span>
+                            <div class="flex space-x-1">
+                                <div class="w-3 h-3 rounded-full bg-secondary-200 border border-secondary-300" title="Fair"></div>
+                                <div class="w-3 h-3 rounded-full bg-accent-300 border border-secondary-300" title="Medium"></div>
+                                <div class="w-3 h-3 rounded-full bg-primary-700 border border-secondary-300" title="Dark"></div>
+                            </div>
+                        </div>
+                        <a href="product_detail.html" class="w-full inline-flex items-center justify-center px-4 py-2 bg-primary text-white hover:bg-primary-600 transition-smooth rounded-lg text-sm font-medium">
+                            View Details
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Continue with more products... -->
+                <!-- Products 6-8 would follow the same pattern -->
+            </div>
+
+            <!-- Pagination -->
+            <div class="flex items-center justify-center mt-12 space-x-2">
+                <button class="px-3 py-2 border border-secondary-300 rounded-lg text-text-secondary hover:bg-surface transition-smooth">
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"/>
+                    </svg>
+                </button>
+                <button class="px-4 py-2 bg-primary text-white rounded-lg">1</button>
+                <button class="px-4 py-2 border border-secondary-300 rounded-lg text-text-secondary hover:bg-surface transition-smooth">2</button>
+                <button class="px-4 py-2 border border-secondary-300 rounded-lg text-text-secondary hover:bg-surface transition-smooth">3</button>
+                <span class="px-2 text-text-secondary">...</span>
+                <button class="px-4 py-2 border border-secondary-300 rounded-lg text-text-secondary hover:bg-surface transition-smooth">7</button>
+                <button class="px-3 py-2 border border-secondary-300 rounded-lg text-text-secondary hover:bg-surface transition-smooth">
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Educational Integration -->
+    <section class="py-12 bg-background">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-8">
+                <h2 class="text-3xl font-accent font-medium text-primary mb-4">
+                    Learn & Discover
+                </h2>
+                <p class="text-lg text-text-secondary">
+                    Educational resources to help you make informed skincare choices
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Ingredient Guide -->
+                <div class="bg-surface p-6 rounded-xl shadow-soft">
+                    <div class="w-12 h-12 bg-success-100 rounded-lg flex items-center justify-center mb-4">
+                        <svg class="w-6 h-6 text-success" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-semibold text-primary mb-2">Ingredient Glossary</h3>
+                    <p class="text-text-secondary mb-4">Learn about active ingredients and their benefits for different skin types and tones.</p>
+                    <a href="javascript:void(0)" class="inline-flex items-center text-primary hover:text-primary-600 font-medium transition-smooth">
+                        Explore Ingredients
+                        <svg class="w-4 h-4 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
+                        </svg>
+                    </a>
+                </div>
+
+                <!-- Routine Builder -->
+                <div class="bg-surface p-6 rounded-xl shadow-soft">
+                    <div class="w-12 h-12 bg-accent-100 rounded-lg flex items-center justify-center mb-4">
+                        <svg class="w-6 h-6 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-semibold text-primary mb-2">Routine Builder</h3>
+                    <p class="text-text-secondary mb-4">Create personalized skincare routines based on your skin profile and goals.</p>
+                    <a href="skin_assessment_tool.html" class="inline-flex items-center text-primary hover:text-primary-600 font-medium transition-smooth">
+                        Build My Routine
+                        <svg class="w-4 h-4 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
+                        </svg>
+                    </a>
+                </div>
+
+                <!-- Skin Tone Guide -->
+                <div class="bg-surface p-6 rounded-xl shadow-soft">
+                    <div class="w-12 h-12 bg-primary-100 rounded-lg flex items-center justify-center mb-4">
+                        <svg class="w-6 h-6 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 21a4 4 0 01-4-4V5a2 2 0 012-2h4a2 2 0 012 2v12a4 4 0 01-4 4zM21 5a2 2 0 00-2-2h-4a2 2 0 00-2 2v12a4 4 0 004 4 4 4 0 004-4V5z"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-semibold text-primary mb-2">Skin Tone Guide</h3>
+                    <p class="text-text-secondary mb-4">Understand your undertones and find products that complement your unique skin tone.</p>
+                    <a href="javascript:void(0)" class="inline-flex items-center text-primary hover:text-primary-600 font-medium transition-smooth">
+                        Learn More
+                        <svg class="w-4 h-4 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-primary-900 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+            <div class="grid md:grid-cols-4 gap-8">
+                <!-- Brand -->
+                <div class="col-span-1">
+                    <div class="flex items-center space-x-2 mb-4">
+                        <svg class="w-8 h-8 text-accent" viewBox="0 0 32 32" fill="currentColor">
+                            <path d="M16 2C8.268 2 2 8.268 2 16s6.268 14 14 14 14-6.268 14-14S23.732 2 16 2zm0 4c5.514 0 10 4.486 10 10s-4.486 10-10 10S6 21.514 6 16 10.486 6 16 6zm-2 4v12l8-6-8-6z"/>
+                        </svg>
+                        <span class="text-xl font-semibold font-accent">Veloura</span>
+                    </div>
+                    <p class="text-primary-200 text-sm mb-4">
+                        Science meets inclusivity for every skin type and tone.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="javascript:void(0)" class="text-primary-300 hover:text-white transition-smooth">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.798-1.574 2.165-2.724-.951.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.179 0-5.515 2.966-4.797 6.045-4.091-.205-7.719-2.165-10.148-5.144-1.29 2.213-.669 5.108 1.523 6.574-.806-.026-1.566-.247-2.229-.616-.054 2.281 1.581 4.415 3.949 4.89-.693.188-1.452.232-2.224.084.626 1.956 2.444 3.379 4.6 3.419-2.07 1.623-4.678 2.348-7.29 2.04 2.179 1.397 4.768 2.212 7.548 2.212 9.142 0 14.307-7.721 13.995-14.646.962-.695 1.797-1.562 2.457-2.549z"/>
+                            </svg>
+                        </a>
+                        <a href="javascript:void(0)" class="text-primary-300 hover:text-white transition-smooth">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M12.017 0C5.396 0 .029 5.367.029 11.987c0 5.079 3.158 9.417 7.618 11.174-.105-.949-.199-2.403.041-3.439.219-.937 1.406-5.957 1.406-5.957s-.359-.72-.359-1.781c0-1.663.967-2.911 2.168-2.911 1.024 0 1.518.769 1.518 1.688 0 1.029-.653 2.567-.992 3.992-.285 1.193.6 2.165 1.775 2.165 2.128 0 3.768-2.245 3.768-5.487 0-2.861-2.063-4.869-5.008-4.869-3.41 0-5.409 2.562-5.409 5.199 0 1.033.394 2.143.889 2.741.099.12.112.225.085.345-.09.375-.293 1.199-.334 1.363-.053.225-.172.271-.402.165-1.495-.69-2.433-2.878-2.433-4.646 0-3.776 2.748-7.252 7.92-7.252 4.158 0 7.392 2.967 7.392 6.923 0 4.135-2.607 7.462-6.233 7.462-1.214 0-2.357-.629-2.75-1.378l-.748 2.853c-.271 1.043-1.002 2.35-1.492 3.146C9.57 23.812 10.763 24.009 12.017 24.009c6.624 0 11.99-5.367 11.99-11.988C24.007 5.367 18.641.001.012.001z.017 0z"/>
+                            </svg>
+                        </a>
+                        <a href="javascript:void(0)" class="text-primary-300 hover:text-white transition-smooth">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Products -->
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Products</h3>
+                    <ul class="space-y-2 text-primary-200">
+                        <li><a href="product_categories.html" class="hover:text-white transition-smooth">All Products</a></li>
+                        <li><a href="product_categories.html" class="hover:text-white transition-smooth">By Skin Type</a></li>
+                        <li><a href="product_categories.html" class="hover:text-white transition-smooth">By Skin Tone</a></li>
+                        <li><a href="product_categories.html" class="hover:text-white transition-smooth">New Arrivals</a></li>
+                    </ul>
+                </div>
+
+                <!-- Support -->
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Support</h3>
+                    <ul class="space-y-2 text-primary-200">
+                        <li><a href="skin_assessment_tool.html" class="hover:text-white transition-smooth">Skin Assessment</a></li>
+                        <li><a href="javascript:void(0)" class="hover:text-white transition-smooth">Contact Us</a></li>
+                        <li><a href="javascript:void(0)" class="hover:text-white transition-smooth">FAQ</a></li>
+                        <li><a href="javascript:void(0)" class="hover:text-white transition-smooth">Shipping Info</a></li>
+                    </ul>
+                </div>
+
+                <!-- Business -->
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Business</h3>
+                    <ul class="space-y-2 text-primary-200">
+                        <li><a href="wholesale_portal.html" class="hover:text-white transition-smooth">Wholesale Portal</a></li>
+                        <li><a href="javascript:void(0)" class="hover:text-white transition-smooth">Become a Partner</a></li>
+                        <li><a href="javascript:void(0)" class="hover:text-white transition-smooth">About Us</a></li>
+                        <li><a href="javascript:void(0)" class="hover:text-white transition-smooth">Careers</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="border-t border-primary-800 mt-8 pt-8 flex flex-col md:flex-row justify-between items-center">
+                <p class="text-primary-300 text-sm">
+                    © 2025 Veloura Skincare. All Rights Reserved.
+                </p>
+                <div class="flex space-x-6 mt-4 md:mt-0">
+                    <a href="javascript:void(0)" class="text-primary-300 hover:text-white text-sm transition-smooth">Privacy Policy</a>
+                    <a href="javascript:void(0)" class="text-primary-300 hover:text-white text-sm transition-smooth">Terms of Service</a>
+                    <a href="javascript:void(0)" class="text-primary-300 hover:text-white text-sm transition-smooth">Cookie Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+<script id="dhws-dataInjector" src="dhws-data-injector.js"></script>
+<script type="module" src="../js/auth.js"></script>
+<script type="module" src="../js/protect.js"></script>
+<script type="module" src="../js/products.js"></script>
+<script type="module">
+  import { registerUser } from "../js/api.js";
+
+  async function submitForm(e) {
+      e.preventDefault();
+
+      const data = {
+          name: document.getElementById("name").value,
+          email: document.getElementById("email").value,
+          password: document.getElementById("password").value,
+      };
+
+      const result = await registerUser(data);
+      console.log(result);
+  }
+</script>
+
+</body>
+</html>

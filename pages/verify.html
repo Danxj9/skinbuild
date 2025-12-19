@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Verify — Skinbuild</title>
+  <link rel="stylesheet" href="../css/main.css" />
+</head>
+<body class="bg-background text-text-primary flex items-center justify-center min-h-screen">
+  <main class="w-full max-w-md p-6 bg-white rounded-lg shadow">
+    <h1 class="text-xl font-bold mb-4">Verify your email</h1>
+    <form id="verifyForm" class="space-y-3">
+      <input
+        id="email"
+        type="email"
+        placeholder="Email"
+        required
+        readonly
+        class="w-full p-2 border rounded bg-gray-100"
+      />
+      <input
+        id="code"
+        type="text"
+        placeholder="Verification code"
+        required
+        class="w-full p-2 border rounded"
+      />
+      <button type="submit" class="w-full py-2 bg-primary text-white rounded">
+        Verify
+      </button>
+    </form>
+  </main>
+
+  <script type="module">
+    document.addEventListener("DOMContentLoaded", () => {
+      const params = new URLSearchParams(window.location.search);
+      const email = params.get("email");
+      if (email) {
+        const emailInput = document.getElementById("email");
+        emailInput.value = email;
+      }
+
+      document.getElementById("verifyForm").addEventListener("submit", async (e) => {
+        e.preventDefault();
+        const email = document.getElementById("email").value.trim();
+        const code = document.getElementById("code").value.trim();
+
+        try {
+          const res = await fetch("http://localhost:5000/api/auth/verify", {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({ email, code }),
+          });
+
+          const data = await res.json();
+          if (!res.ok) throw new Error(data.message || "Verification failed");
+
+          alert("Email verified successfully! Please login.");
+          window.location.href = "login.html";
+        } catch (err) {
+          alert(err.message || "Verification failed");
+        }
+      });
+    });
+  </script>
+</body>
+</html>

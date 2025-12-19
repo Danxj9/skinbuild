@@ -1,0 +1,15 @@
+{
+  "short_name": "veloura",
+  "name": "veloura",
+  "icons": [
+    {
+      "src": "favicon.ico",
+      "sizes": "10x64 10x32 10x24 11x16",
+      "type": "image/x-icon"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#000000",
+  "background_color": "#ffffff"
+}
